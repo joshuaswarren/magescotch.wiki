@@ -1,0 +1,1 @@
+1. Make sure you're running the most recent version of the base box. From the magescotch home directory, run `vagrant box update` to check for and download the most recent updates. Warning: If there is an update, vagrant will download the entire base box, which can be 2-3 gigabytes.
