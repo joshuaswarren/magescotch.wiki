@@ -5,8 +5,11 @@ Ensure you have the latest version of Vagrant installed - https://www.vagrantup.
 From a terminal, run: 
 
 git@github.com:joshuaswarren/magescotch.git
+
 cd magescotch
+
 vagrant box update
+
 vagrant up
 
 When you're done for the day, run 'vagrant halt' from the terminal to halt the virtual machine so that it's no longer running and using system resources/battery life/etc.
