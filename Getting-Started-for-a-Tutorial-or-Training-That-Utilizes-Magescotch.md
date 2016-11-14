@@ -1,6 +1,6 @@
-Ensure you have the latest version of VirtualBox installed
+Ensure you have the latest version of VirtualBox installed - https://www.virtualbox.org/wiki/Downloads
 
-Ensure you have the latest version of Vagrant installed
+Ensure you have the latest version of Vagrant installed - https://www.vagrantup.com/downloads.html
 
 From a terminal, run: 
 
